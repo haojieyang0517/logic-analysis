@@ -1,0 +1,28 @@
+﻿Addr,Register,Value,Last time (ms),Last op,Reads,Writes,Description
+0x01,RegOpMode,0x15,4310000.005460,WRITE,3,64,Modulation and operating mode
+0x02,RegBitrateMsb,0x02,447.620360,READ,4,0,FSK bit-rate divider MSB
+0x03,RegBitrateLsb,0xFF,120.579900,READ,1,0,FSK bit-rate divider LSB
+0x04,RegFdevMsb,0x00,107.932780,READ,1,0,Frequency deviation MSB
+0x06,RegFrfMsb,0xE5,655.846240,WRITE,1,29,RF carrier frequency MSB
+0x07,RegFrfMid,0x3B,655.846240,WRITE,0,29,RF carrier frequency middle byte
+0x08,RegFrfLsb,0xF7,655.846240,WRITE,0,30,RF carrier frequency LSB
+0x09,RegPaConfig,0x8B,655.879660,WRITE,19,19,PA path and output power
+0x0C,RegLna,0xC3,2600000.261680,READ,14,9,LNA gain and boost
+0x10,RegRssiThresh,0xF0,447.609980,READ,4,1,RSSI trigger threshold
+0x11,RegRssiValue,0xC7,4310000.268740,READ,32,0,Current FSK RSSI
+0x12,RegRxBw,0x2C,107.947920,READ,1,0,FSK channel filter bandwidth
+0x16,Reg0x16,0xE1,120.606820,READ,1,0,LoRa register
+0x1B,RegAfcMsb,0x00,2600000.254820,READ,14,0,AFC correction MSB
+0x1C,RegAfcLsb,0x0A,2600000.254820,READ,14,0,AFC correction LSB
+0x1D,RegFeiMsb,0x01,2600000.268040,READ,14,0,Frequency error MSB
+0x1E,RegFeiLsb,0x48,2600000.268040,READ,14,0,Frequency error LSB
+0x20,RegRxTimeout1,0x30,434.243040,READ,1,0,RSSI acquisition timeout
+0x2D,RegSyncValue6,0xC3,447.603480,READ,2,0,Sync word byte 6
+0x31,RegPacketConfig2,0x40,655.890040,WRITE,17,29,FSK packet/continuous mode
+0x32,RegPayloadLength,0x0D,655.893960,WRITE,16,29,FSK fixed/max payload length
+0x35,RegFifoThresh,0xA0,4310000.009400,WRITE,0,31,FIFO threshold and TX start condition
+0x40,RegDioMapping1,0x00,655.853800,WRITE,0,31,DIO0-DIO3 mapping
+0x41,RegDioMapping2,0x70,655.853800,WRITE,0,29,DIO4-DIO5 and CLKOUT mapping
+0x48,Reg0x48,0x58,434.228740,READ,1,0,Undocumented or reserved register
+0x50,Reg0x50,0x00,447.613920,READ,2,0,Undocumented or reserved register
+0x5A,RegPaDac,0x87,655.873160,READ,19,0,High-power PA option

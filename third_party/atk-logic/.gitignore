@@ -1,0 +1,4 @@
+/build-ucrt/
+/dist/
+__pycache__/
+*.pyc

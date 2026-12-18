@@ -1,0 +1,47 @@
+# 个人逆向进度与本机临时目录
+/逆向进度/
+/.tmp/
+
+# Python 缓存与测试产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# C / C++ / CMake 构建产物
+/third_party/atk-logic/build-ucrt/
+/third_party/atk-logic/dist/
+/third_party/atk_libsigrokdecode/.tmp/
+/third_party/atk_libsigrokdecode/.home/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+build/
+Debug/
+Release/
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# .NET / Visual Studio 用户和构建文件
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# 编辑器和操作系统杂项
+/third_party/atk-logic/.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.log
